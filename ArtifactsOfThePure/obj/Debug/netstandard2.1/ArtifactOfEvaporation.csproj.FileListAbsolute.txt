@@ -1,0 +1,11 @@
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\bin\Debug\netstandard2.1\ArtifactOfEvaporation.deps.json
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\bin\Debug\netstandard2.1\ArtifactOfEvaporation.dll
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\bin\Debug\netstandard2.1\ArtifactOfEvaporation.pdb
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.csproj.AssemblyReference.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.AssemblyInfoInputs.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.AssemblyInfo.cs
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.csproj.CoreCompileInputs.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.sourcelink.json
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.dll
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactOfEvaporation\obj\Debug\netstandard2.1\ArtifactOfEvaporation.pdb

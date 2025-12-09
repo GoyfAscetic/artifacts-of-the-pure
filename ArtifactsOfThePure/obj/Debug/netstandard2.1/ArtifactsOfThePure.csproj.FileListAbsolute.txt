@@ -1,0 +1,6 @@
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.csproj.AssemblyReference.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.AssemblyInfoInputs.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.AssemblyInfo.cs
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.csproj.CoreCompileInputs.cache
+C:\Users\aheid\dev\mod\RoR2\escape-the-rain\ArtifactsOfThePure\obj\Debug\netstandard2.1\ArtifactsOfThePure.sourcelink.json

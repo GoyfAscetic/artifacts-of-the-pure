@@ -1,0 +1,7 @@
+{
+	strings:
+	{
+		"ARTIFACT_OF_PURE_EVAPORATION_NAME" : "Artifact of Evaporation",
+		"ARTIFACT_OF_PURE_EVAPORATION_DESC" : "Defy death by evaporating your power so you may rain down once again.",
+	}
+}
